@@ -1,15 +1,17 @@
-# RustCourse
+# Tutorust
 
-An interactive Rust learning desktop application built with Rust, `eframe`, and `egui`.
+An interactive Rust learning desktop app built with Rust, `eframe`, and `egui`.
+
+## Learning path
+
+The course starts with 24 short absolute-beginner lessons before moving into the original core Rust, egui, and crate lessons. New concepts are introduced gradually, with plain-English definitions, small examples, hints, starter code, and tests.
 
 ## Requirements
 
-- Rust toolchain (stable), installed with [rustup](https://rustup.rs)
+- Stable Rust toolchain, installed with [rustup](https://rustup.rs)
 - Cargo
 
 ## Build and run
-
-From this directory:
 
 ```powershell
 cargo run
@@ -26,4 +28,5 @@ The executable will be created under `target/release/`.
 ## Notes
 
 - Lesson progress is saved in `.rustcourse` in your home directory.
-- Some lessons use additional crates and may need an internet connection the first time they are checked.
+- The standard-library lessons run locally with `rustc`.
+- egui and external-crate lessons use Cargo and may need internet access the first time so dependencies can be downloaded.

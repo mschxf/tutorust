@@ -193,7 +193,7 @@ mod tests {
 
     #[test]
     fn tokens_cover_input_exactly() {
-        let src = "fn main() { let s = \"héllo\\\"\\"; // c\n let x = 1.5; 'a: loop {} /* x */ }";
+        let src = "fn main() { let s = \"héllo\\\"\"; // c\n let x = 1.5; 'a: loop {} /* x */ }";
         let joined: String = tokenize(src).iter().map(|(s, e, _)| &src[*s..*e]).collect();
         assert_eq!(joined, src);
     }
